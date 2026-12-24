@@ -1,31 +1,58 @@
-* { 
-    font-family: Arial, sans-serif; } 
-    
-input[
-    type="password"
-] 
-{ 
-    background-color: #fdecea; 
+body 
+{ margin: 0; 
+font-family: 'Helvetica Neue', Arial, sans-serif; 
+background-color: #f1f4f8; 
 } 
-a[
-    target="_blank"
-] 
-{ 
-    color: purple; font-weight: bold; 
+h1, h2, h3, p 
+{ margin: 0 0 6px 0; }
+header { 
+width: 100vw; 
+height: 12vh; 
+background-color: #0b6fbf; 
+color: white; 
+text-align: center; 
+border-radius: 1vmin; 
+} header 
+h1 { 
+ line-height: 12vh; 
 }
-li   
-{ 
-    color: green; 
+.hero {   
+    width: 90vw;    
+    height: 40vh;   
+    margin: 10px auto;    
+    background-color: #ffffff;    
+    color: #0b6fbf;    
+    font-size: 1rem;    
+    border-radius: 2vmin;    
+    text-align: center; 
 } 
-.menu > 
-li { 
-    color: #0b6fbf; 
+.hero h2 { 
+    font-size: 1.8rem; 
 }
-    
-p { 
-    color: #c67b00; 
-} 
-h3 ~ p { color: #c67b00; }
-h3 + p { background-color: yellow; }
-.menu > li:first-child { font-weight: bold; }
-.menu > li:last-child  { font-style: italic; }
+.service {    
+    width: 80vmin;    
+    height: 15vh;   
+    margin: 8px auto;    
+    background-color: #e6f2ff;    
+    color: #0b6fbf;    
+    text-align: left;    
+    border-radius: 1.5vmin; 
+}
+.rtl-demo {    
+    direction: rtl;    
+    unicode-bidi: bidi-override;    
+    margin: 8px;    
+    padding: 10px;    
+    background-color: #fff8e6;    
+    color: #c67b00;    
+    border-radius: 1vmax; 
+}
+footer {    
+    width: 100vw;    
+    height: 10vh;    
+    line-height: 10vh;    
+    background-color: #0b6fbf;    
+    color: white;    
+    text-align: center;    
+    border-radius: 1vmin; 
+}
