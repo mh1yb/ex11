@@ -1,0 +1,31 @@
+* { 
+    font-family: Arial, sans-serif; } 
+    
+input[
+    type="password"
+] 
+{ 
+    background-color: #fdecea; 
+} 
+a[
+    target="_blank"
+] 
+{ 
+    color: purple; font-weight: bold; 
+}
+li   
+{ 
+    color: green; 
+} 
+.menu > 
+li { 
+    color: #0b6fbf; 
+}
+    
+p { 
+    color: #c67b00; 
+} 
+h3 ~ p { color: #c67b00; }
+h3 + p { background-color: yellow; }
+.menu > li:first-child { font-weight: bold; }
+.menu > li:last-child  { font-style: italic; }
